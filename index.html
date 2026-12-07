@@ -3,10 +3,27 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ali Ghajari | Senior UI/UX Designer & Product Manager</title>
-<meta name="description" content="Senior UI/UX Designer and Product Manager with 9+ years of experience in product design, web and mobile app design, design systems and branding. 40+ projects delivered. Based in Dubai.">
-<meta property="og:title" content="Ali Ghajari — Senior UI/UX Designer">
+<title>Ali Parviz Ghajari | Senior UI/UX Designer & Product Manager</title>
+<meta name="description" content="Senior UI/UX Designer and Product Manager with 9+ years of experience in fintech, banking, e-commerce and SaaS product design. 40+ products delivered, design systems, user research. Based in Dubai.">
+<meta property="og:title" content="Ali Parviz Ghajari | Senior UI/UX Designer & Product Manager">
 <meta property="og:description" content="Apps, dashboards, e-commerce and brand identities. Remote from Dubai.">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="canonical" href="https://alighajari.github.io/">
+<meta property="og:url" content="https://alighajari.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ali Parviz Ghajari">
+<meta property="og:image" content="https://alighajari.github.io/images/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ali Parviz Ghajari, Senior UI/UX Designer and Product Manager">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Ali Parviz Ghajari | Senior UI/UX Designer & Product Manager">
+<meta name="twitter:description" content="9+ years designing fintech, banking, e-commerce and SaaS products. Portfolio, case studies and resume.">
+<meta name="twitter:image" content="https://alighajari.github.io/images/og-image.jpg">
+<meta name="author" content="Ali Parviz Ghajari">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#121212">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23121212'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='Georgia,serif' font-size='38' fill='%23f2efea'%3EA%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
@@ -62,28 +79,103 @@ h3.s:first-child{margin-top:0}
 footer{padding:36px 0;color:var(--mute);font-size:13px}
 footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 @media(max-width:760px){nav{display:none}.about,.proj{grid-template-columns:1fr;gap:24px}.proj:nth-of-type(even) .shot{order:0}.job{grid-template-columns:1fr;gap:4px}.contact{padding:36px 24px}}
+
+/* motion */
+@keyframes up{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+@keyframes float{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(-24px,22px) scale(1.08)}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(76,201,160,.6)}100%{box-shadow:0 0 0 8px rgba(76,201,160,0)}}
+.hero{position:relative;isolation:isolate}
+.hero::before{content:"";position:absolute;right:0;top:6%;width:min(420px,70vw);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 35%,rgba(199,125,255,.38),rgba(90,168,255,.2) 45%,transparent 70%);filter:blur(34px);z-index:-1;pointer-events:none;animation:float 12s ease-in-out infinite}
+.hero>*{animation:up .9s cubic-bezier(.2,.7,.2,1) both}
+.hero>:nth-child(2){animation-delay:.12s}.hero>:nth-child(3){animation-delay:.24s}.hero>:nth-child(4){animation-delay:.36s}
+.upd::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:#4cc9a0;margin-right:6px;animation:pulse 2s infinite}
+nav a{position:relative}
+nav a::after{content:"";position:absolute;left:0;bottom:-4px;height:1px;width:100%;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform .3s}
+nav a:hover::after{transform:scaleX(1)}
+.btn{transition:transform .25s,opacity .25s,background .25s}
+.btn:hover{transform:translateY(-2px)}
+.chips li{transition:border-color .25s,color .25s,transform .25s}
+.chips li:hover{border-color:var(--mute);color:var(--text);transform:translateY(-2px)}
+html.js .rv{opacity:0;transform:translateY(24px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+html.js .rv.in{opacity:1;transform:none}
+.facts>div:nth-child(2){transition-delay:.1s}
+.proj{position:relative}
+.proj::before{content:"";position:absolute;left:0;top:-1px;height:2px;width:100%;background:var(--c);transform:scaleX(0);transform-origin:left;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.proj.in::before,html:not(.js) .proj::before{transform:scaleX(1)}
+html.js .proj .shot,html.js .proj>div:last-child{opacity:0;transform:translateY(28px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+html.js .proj>div:last-child{transition-delay:.15s}
+html.js .proj.in .shot,html.js .proj.in>div:last-child{opacity:1;transform:none}
+.shot img{transition:transform .5s cubic-bezier(.2,.7,.2,1),box-shadow .5s}
+.shot img:hover{transform:translateY(-5px);box-shadow:0 22px 44px -22px color-mix(in srgb,var(--c) 70%,transparent)}
+/* skills */
+.rings{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-bottom:56px}
+.ring{text-align:center}
+.ring svg{width:100%;max-width:150px;display:block;margin:0 auto 8px}
+.ring circle{fill:none;stroke-width:6}
+.ring .bg{stroke:var(--line)}
+.ring .fg{stroke:url(#g);stroke-linecap:round;stroke-dasharray:264;stroke-dashoffset:264;transition:stroke-dashoffset 1.5s cubic-bezier(.2,.7,.2,1)}
+.ring.in .fg,html:not(.js) .ring .fg{stroke-dashoffset:calc(264 * (1 - var(--v) / 100))}
+.ring text{font:500 22px var(--serif);fill:var(--text)}
+.ring span{font-size:14px;color:var(--mute)}
+.bars{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.skill{margin-bottom:18px}
+.sk-h{display:flex;justify-content:space-between;font-size:14px;margin-bottom:8px}
+.sk-h b{font-weight:400;color:var(--mute)}
+.bar{height:6px;background:var(--line);border-radius:9px;overflow:hidden}
+.bar i{display:block;height:100%;width:calc(var(--v) * 1%);background:linear-gradient(90deg,#c77dff,#5aa8ff);border-radius:9px;transform:scaleX(0);transform-origin:left;transition:transform 1.3s cubic-bezier(.2,.7,.2,1)}
+.skill.in .bar i,html:not(.js) .bar i{transform:scaleX(1)}
+@media(max-width:760px){.rings{grid-template-columns:1fr 1fr}.bars{grid-template-columns:1fr;gap:24px}}
+@media(prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important}}
+
+.impact{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.impact>div{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:24px}
+.impact b{display:block;font:400 clamp(34px,4vw,46px)/1.1 var(--serif);background:linear-gradient(90deg,#c77dff,#5aa8ff);-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:400}
+.impact .l{display:block;font-size:14px;color:var(--mute);margin-top:8px}
+.cases{display:grid;gap:20px}
+.case{display:grid;grid-template-columns:1fr 2fr;gap:32px;padding:32px;background:var(--panel);border:1px solid var(--line);border-top:2px solid var(--c);border-radius:18px}
+.case h3{font:500 32px/1.1 var(--serif)}
+.case dl{display:grid;grid-template-columns:100px 1fr;gap:12px 20px;font-size:15px;margin:0}
+.case dt{color:var(--mute);font-size:13px;padding-top:3px}
+.case dd{margin:0}
+@media(max-width:900px){.impact{grid-template-columns:1fr 1fr}}
+@media(max-width:760px){.case{grid-template-columns:1fr;gap:16px;padding:24px}.case dl{grid-template-columns:1fr;gap:2px}.case dd{margin-bottom:10px}}
+@media(max-width:480px){.logo{font-size:18px}.impact{grid-template-columns:1fr}}
+.plink{display:inline-block;margin-top:14px;font-size:14px;color:var(--c);text-decoration:none;border-bottom:1px solid currentColor;transition:opacity .25s}
+.plink span{display:inline-block;transition:transform .25s}
+.plink:hover span{transform:translateX(4px)}
+.case dd a{color:var(--text)}
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Ali Ghajari","jobTitle":"Senior UI/UX Designer and Product Manager","email":"alinj0022@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Dubai","addressCountry":"AE"},"sameAs":["https://dribbble.com/ali47","https://www.linkedin.com/in/ali-parviz-9133161bb/","https://www.instagram.com/ali_ghajary","https://t.me/Alighajarii"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://alighajari.github.io/#site","url":"https://alighajari.github.io/","name":"Ali Parviz Ghajari","inLanguage":"en"},{"@type":"Person","@id":"https://alighajari.github.io/#person","name":"Ali Parviz Ghajari","alternateName":"Ali Ghajari","url":"https://alighajari.github.io/","image":"https://alighajari.github.io/images/og-image.jpg","jobTitle":"Senior UI/UX Designer and Product Manager","description":"UI/UX designer and project manager with 9+ years of experience in fintech, banking, e-commerce and SaaS product design.","email":"alinj0022@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Dubai","addressCountry":"AE"},"knowsAbout":["UI/UX design","Product design","Design systems","User research","Fintech UX","Dashboard design","Brand identity","Project management"],"alumniOf":{"@type":"CollegeOrUniversity","name":"Islamic Azad University, Najafabad"},"sameAs":["https://dribbble.com/ali47","https://www.linkedin.com/in/ali-parviz-9133161bb/","https://www.instagram.com/ali_ghajary","https://t.me/Alighajarii"]}]}</script>
 </head>
 <body>
 <header><div class="wrap">
-<a class="logo" href="#top">Ali Ghajari</a>
-<nav><a href="#work">Work</a><a href="#brand">Branding</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+<a class="logo" href="#top">Ali Parviz Ghajari</a>
+<nav><a href="#cases">Case studies</a><a href="#work">Work</a><a href="#brand">Branding</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
 <span class="upd" title="This portfolio has been refreshed">Updated Dec 2026</span>
 </div></header>
 
 <main id="top">
 <div class="wrap">
 <div class="hero">
-<h1>Ali Ghajari</h1>
+<h1>Ali Parviz Ghajari</h1>
 <p class="role">Senior UI/UX Designer &amp; Product Manager</p>
 <p>Based in Dubai, working remotely. I design apps, dashboards, online stores and brand identities, and lead the teams that ship them.</p>
-<div class="btns"><a class="btn p" href="#work">See the work</a><a class="btn" href="mailto:alinj0022@gmail.com">Email me</a></div>
+<div class="btns"><a class="btn p" href="#work">See the work</a><a class="btn" href="mailto:alinj0022@gmail.com">Email me</a><a class="btn" href="Ali_Parviz_Ghajari_Resume.pdf" download>Download resume</a></div>
 </div>
 <div class="facts">
 <div><b>9+</b><span>years leading design projects</span></div>
 <div><b>40+</b><span>projects delivered</span></div>
 </div>
+
+<section id="impact" style="padding:56px 0 0">
+<h2>Impact</h2>
+<div class="impact"><div><b><span data-n="20" data-s="%">20%</span></b><span class="l">lower drop-off after I redesigned the user onboarding flow (ForLocals)</span></div><div><b><span data-n="15" data-s="%">15%</span></b><span class="l">higher user acquisition through better usability and A/B testing (Vista Team)</span></div><div><b>Up to <span data-n="20" data-s="%">20%</span></b><span class="l">growth in sales and customers, reached on several projects</span></div><div><b>Up to <span data-n="50" data-s="%">50%</span></b><span class="l">increase in company sales after the <a href="https://sorcow.com/" rel="noopener">Sorcow</a> redesign, with site SEO also up 15 to 20%</span></div></div>
+</section>
+
+<section id="cases" style="padding-bottom:0">
+<h2>Case studies</h2>
+<div class="cases"><article class="case" style="--c:#4cc9a0"><div><h3>Sorcow</h3><span class="tag" style="color:#4cc9a0">Online store · Website, app and dashboards</span></div><dl><dt>Challenge</dt><dd>Redesign and upgrade Sorcow’s online store across the website, the app and internal dashboards in about 40 days.</dd><dt>My role</dt><dd>Design manager. I led a three-person team and assigned tasks across its members.</dd><dt>Scope</dt><dd>Owned the design system, the app, the management and finance dashboards and parts of the website. I stayed responsible for later design updates and improvements.</dd><dt>Outcome</dt><dd>Company sales increased by up to 50%. The company ranked higher in Google search and the site’s SEO improved by 15 to 20%.</dd><dt>Link</dt><dd><a href="https://sorcow.com/" target="_blank" rel="noopener noreferrer">sorcow.com</a></dd></dl></article><article class="case" style="--c:#6c9bff"><div><h3>Saturn</h3><span class="tag" style="color:#6c9bff">Exchange platform · Web and mobile</span></div><dl><dt>Challenge</dt><dd>Create one clean, intuitive experience for an international exchange platform on web and mobile, with strong tools for tracking assets.</dd><dt>My role</dt><dd>Lead UI/UX designer in a collaborative team.</dd><dt>Approach</dt><dd>Built a component-based design system so web and mobile share one look and feel and the team could work faster. Designed the swap and transfer flows and the analytics views.</dd><dt>Outcome</dt><dd>A unified web and mobile product with a shared component library and built-in asset analytics.</dd></dl></article><article class="case" style="--c:#c77dff"><div><h3>Kubara</h3><span class="tag" style="color:#c77dff">Crypto wallet · Mobile app</span></div><dl><dt>Challenge</dt><dd>A Swedish client wanted one wallet for beginners and experienced traders, from secure storage to simple trading.</dd><dt>My role</dt><dd>UI/UX designer for the mobile app.</dd><dt>Approach</dt><dd>Kept the home screen focused on balance, rewards and assets, with a short sign-up and a clear asset view for send, receive and history. Used a dark theme with pink and blue neon accents and extended the design to a smartwatch view.</dd><dt>Outcome</dt><dd>A complete wallet design covering onboarding, trading, asset management, profile and watch screens.</dd></dl></article><article class="case" style="--c:#e27ad0"><div><h3>Deepnosis</h3><span class="tag" style="color:#e27ad0">Health platform · Web app</span></div><dl><dt>Challenge</dt><dd>Help patients and doctors interact and access health information coming from questionnaires, wearables and medical records, in an interface that stays easy to use.</dd><dt>My role</dt><dd>UX and UI designer for the web application.</dd><dt>Approach</dt><dd>Designed a step-by-step health questionnaire and color-coded result views, plus the landing page that explains the service.</dd><dt>Outcome</dt><dd>A user-friendly web app that connects patients and doctors around shared health data.</dd></dl></article></div>
+</section>
 
 <section id="work">
 <h2>Product design</h2>
@@ -97,7 +189,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 <article class="proj" style="--c:#b6f23a">
 <div class="shot"><img src="images/dashboard.jpg" alt="Crypto dashboard web interface with balance chart and exchange panel" width="1400" height="1183" loading="lazy"></div>
 <div><h3>Crypto Dashboard</h3><span class="tag" style="color:#b6f23a">Web dashboard</span>
-<p>Designed a crypto web dashboard for monitoring and managing digital assets, with exchange rates, wallet balances and card details in one view. Prioritized core actions (buy, sell, track) to support clear, data-driven decisions.</p><div class="tools">Figma · Illustrator</div></div>
+<p>Designed a crypto web dashboard for monitoring and managing digital assets, with exchange rates, wallet balances and card details in one view. Prioritized core actions (buy, sell, track) to support clear, data-driven decisions.</p><div class="tools">Figma · Illustrator</div><br><a class="plink" href="https://dribbble.com/shots/18416890-Crypto-Dashboard-UI" target="_blank" rel="noopener noreferrer">View on Dribbble <span aria-hidden="true">→</span></a></div>
 </article>
 
 <article class="proj" style="--c:#4d7cff">
@@ -109,13 +201,13 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 <article class="proj" style="--c:#2fe0b5">
 <div class="shot"><img src="images/fitness.jpg" alt="Fitness app screens with activity, sleep and heart rate tracking" width="1400" height="1183" loading="lazy"></div>
 <div><h3>Fitness App</h3><span class="tag" style="color:#2fe0b5">Mobile app</span>
-<p>Designed a mobile fitness app covering workout, sleep and wellbeing tracking, smartwatch sync (heart rate, steps) and progress analytics with personalized recommendations.</p><div class="tools">Figma · Illustrator</div></div>
+<p>Designed a mobile fitness app covering workout, sleep and wellbeing tracking, smartwatch sync (heart rate, steps) and progress analytics with personalized recommendations.</p><div class="tools">Figma · Illustrator</div><br><a class="plink" href="https://dribbble.com/shots/18787472-Fitness-Application" target="_blank" rel="noopener noreferrer">View on Dribbble <span aria-hidden="true">→</span></a></div>
 </article>
 
 <article class="proj" style="--c:#5c6cff">
 <div class="shot"><img src="images/components.jpg" alt="Dashboard UI kit components: cards, calendar, charts and chat" width="1400" height="1183" loading="lazy"></div>
 <div><h3>Components</h3><span class="tag" style="color:#8f9bff">UI kit · Dashboards</span>
-<p>Created a dashboard UI kit of reusable components (charts, calendars, chat, cards) in Figma to speed up design iteration and keep interfaces consistent.</p><div class="tools">Figma · Illustrator</div></div>
+<p>Created a dashboard UI kit of reusable components (charts, calendars, chat, cards) in Figma to speed up design iteration and keep interfaces consistent.</p><div class="tools">Figma · Illustrator</div><br><a class="plink" href="https://dribbble.com/shots/18044648-Components" target="_blank" rel="noopener noreferrer">View on Dribbble <span aria-hidden="true">→</span></a></div>
 </article>
 
 <article class="proj" style="--c:#e27ad0">
@@ -127,13 +219,13 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 <article class="proj" style="--c:#ff9a3c">
 <div class="shot"><img src="images/doctoreto.jpg" alt="Doctoreto doctor appointment app screens" width="1400" height="1183" loading="lazy"></div>
 <div><h3>Doctoreto</h3><span class="tag" style="color:#ff9a3c">Doctor appointments · Mobile app</span>
-<p>Designed a subscription-based doctor appointment app with doctor profiles and timetables, booking, and post-visit chat with photo and video sharing. Focused on easy navigation, clear calls to action and personalized recommendations.</p><div class="tools">Figma</div></div>
+<p>Designed a subscription-based doctor appointment app with doctor profiles and timetables, booking, and post-visit chat with photo and video sharing. Focused on easy navigation, clear calls to action and personalized recommendations.</p><div class="tools">Figma</div><br><a class="plink" href="https://dribbble.com/shots/19194030-Doctor-App" target="_blank" rel="noopener noreferrer">View on Dribbble <span aria-hidden="true">→</span></a></div>
 </article>
 
 <article class="proj" style="--c:#4f8f7e">
 <div class="shot"><img src="images/zeevash.jpg" alt="Zeevash online pharmacy marketplace in Persian" width="1400" height="1183" loading="lazy"></div>
 <div><h3>Zeevash</h3><span class="tag" style="color:#6fb8a4">Online pharmacy marketplace · Web and mobile</span>
-<p>Designed an online pharmacy marketplace for web and mobile, with detailed product information (ingredients, dosages), ratings and reviews, and secure ordering. Built right-to-left (RTL) Persian interfaces.</p><div class="tools">Figma · Illustrator · Photoshop</div></div>
+<p>Designed an online pharmacy marketplace for web and mobile, with detailed product information (ingredients, dosages), ratings and reviews, and secure ordering. Built right-to-left (RTL) Persian interfaces.</p><div class="tools">Figma · Illustrator · Photoshop</div><br><a class="plink" href="https://zeevash.com/" target="_blank" rel="noopener noreferrer">Visit zeevash.com <span aria-hidden="true">→</span></a></div>
 </article>
 </section>
 
@@ -168,33 +260,41 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 <section id="about" class="about">
 <div>
 <h2>About</h2>
-<p>UI/UX designer and project manager with 9+ years of experience in product design, SaaS design, web and mobile app design, and branding. I have delivered 40+ projects, including location-based apps, social media platforms and e-commerce stores. My industrial engineering background and user-centered design approach help me design for business results, and I lead cross-functional teams to deliver on time and within budget.</p>
+<p>UI/UX designer and project manager with 9+ years of experience building digital products for fintech, banking, e-commerce and SaaS. I have designed 40+ products across mobile and web, built and scaled design systems, and led cross-functional teams of 4 to 5 people as the link between clients, stakeholders and developers. My industrial engineering background and research-driven approach help me design for measurable business results.</p>
 </div>
 <div>
-<h3 class="s">Design skills</h3>
-<ul class="chips"><li>UI / UX design</li><li>UX research</li><li>Wireframing</li><li>Grid and layout</li><li>Color theory</li><li>Product design</li><li>Mobile app design</li><li>Web design</li><li>Dashboard design</li><li>Social media graphics</li></ul>
-<h3 class="s">Software skills</h3>
-<ul class="chips"><li>Figma</li><li>Adobe XD</li><li>Photoshop</li><li>Illustrator</li></ul>
-<h3 class="s">Professional skills</h3>
-<ul class="chips"><li>Team management</li><li>Communication</li><li>Problem solving</li><li>Time management</li><li>Adaptability</li><li>Marketing</li></ul>
+<h3 class="s">Design and research</h3>
+<ul class="chips"><li>UI/UX design</li><li>Wireframing and prototyping</li><li>Design systems</li><li>User research</li><li>Usability testing</li><li>A/B testing</li><li>Information architecture</li><li>Accessibility (WCAG)</li><li>Responsive web and app design</li><li>Dashboard design</li><li>Fintech UX</li><li>Conversion optimization</li><li>Brand identity</li></ul>
+<h3 class="s">Product and management</h3>
+<ul class="chips"><li>Project management</li><li>Agile collaboration</li><li>Stakeholder management</li><li>Cross-functional leadership</li><li>Mentoring</li><li>Team of 4 to 5</li></ul>
+</div>
+</section>
+
+<section id="skills" style="padding-top:0">
+<h2>Software proficiency</h2>
+<div class="rings"><div class="ring" style="--v:90"><svg viewBox="0 0 100 100" role="img" aria-label="Figma 90%"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c77dff"/><stop offset="1" stop-color="#5aa8ff"/></linearGradient></defs><circle class="bg" cx="50" cy="50" r="42"/><circle class="fg" cx="50" cy="50" r="42" transform="rotate(-90 50 50)"/><text x="50" y="57" text-anchor="middle">90%</text></svg><span>Figma</span></div><div class="ring" style="--v:90"><svg viewBox="0 0 100 100" role="img" aria-label="Adobe XD 90%"><circle class="bg" cx="50" cy="50" r="42"/><circle class="fg" cx="50" cy="50" r="42" transform="rotate(-90 50 50)"/><text x="50" y="57" text-anchor="middle">90%</text></svg><span>Adobe XD</span></div><div class="ring" style="--v:80"><svg viewBox="0 0 100 100" role="img" aria-label="Photoshop 80%"><circle class="bg" cx="50" cy="50" r="42"/><circle class="fg" cx="50" cy="50" r="42" transform="rotate(-90 50 50)"/><text x="50" y="57" text-anchor="middle">80%</text></svg><span>Photoshop</span></div><div class="ring" style="--v:75"><svg viewBox="0 0 100 100" role="img" aria-label="Illustrator 75%"><circle class="bg" cx="50" cy="50" r="42"/><circle class="fg" cx="50" cy="50" r="42" transform="rotate(-90 50 50)"/><text x="50" y="57" text-anchor="middle">75%</text></svg><span>Illustrator</span></div></div>
+<div class="bars">
+<div><h3 class="s">Design tools</h3><div class="skill" style="--v:90"><div class="sk-h"><span>Figma</span><b data-n="90">90%</b></div><div class="bar"><i></i></div></div><div class="skill" style="--v:90"><div class="sk-h"><span>Adobe XD</span><b data-n="90">90%</b></div><div class="bar"><i></i></div></div><div class="skill" style="--v:80"><div class="sk-h"><span>Photoshop</span><b data-n="80">80%</b></div><div class="bar"><i></i></div></div><div class="skill" style="--v:75"><div class="sk-h"><span>Illustrator</span><b data-n="75">75%</b></div><div class="bar"><i></i></div></div><div class="skill" style="--v:60"><div class="sk-h"><span>InDesign</span><b data-n="60">60%</b></div><div class="bar"><i></i></div></div><div class="skill" style="--v:60"><div class="sk-h"><span>Premiere Pro</span><b data-n="60">60%</b></div><div class="bar"><i></i></div></div></div>
+<div><h3 class="s">Project management and productivity tools</h3><div class="skill" style="--v:80"><div class="sk-h"><span>Trello</span><b data-n="80">80%</b></div><div class="bar"><i></i></div></div><div class="skill" style="--v:80"><div class="sk-h"><span>MS Office</span><b data-n="80">80%</b></div><div class="bar"><i></i></div></div><div class="skill" style="--v:70"><div class="sk-h"><span>Asana</span><b data-n="70">70%</b></div><div class="bar"><i></i></div></div><div class="skill" style="--v:60"><div class="sk-h"><span>Jira</span><b data-n="60">60%</b></div><div class="bar"><i></i></div></div></div>
 </div>
 </section>
 
 <section id="experience" style="padding-top:0">
 <h2>Work experience</h2>
-<div class="job"><time>2021 – Now</time><div><h3>ForLocals</h3><p>Senior UI/UX Designer · Full time</p></div></div>
+<div class="job"><time>2022 – Present</time><div><h3>ForLocals</h3><p>UX/UI Designer and Project Manager · Remote<br>Lead UI/UX design and delivery for banks, fintech companies and financial platforms across mobile and web. Redesigned the user onboarding flow, reducing drop-off by 20%. Built design systems, ran user research (interviews, field studies, usability testing) and led teams of 4 to 5 designers and developers, mentoring junior designers.</p></div></div>
 <div class="job"><time>2019 – 2024</time><div><h3>Masystems</h3><p>Senior UI/UX Designer · Part time</p></div></div>
 <div class="job"><time>2020 – 2022</time><div><h3>Obtic Studio</h3><p>Senior UI/UX Designer · Part time</p></div></div>
-<div class="job"><time>2016 – 2022</time><div><h3>Vista Team</h3><p>Senior UI/UX Designer and Project Manager · Full time<br>Led UI/UX design and project management for 40+ projects, including location-based apps, social platforms and e-commerce stores, working with cross-functional teams.</p></div></div>
+<div class="job"><time>2016 – 2022</time><div><h3>Vista Team</h3><p>UI/UX Designer · On-site<br>Designed 40+ digital products across e-commerce, location-based services and SaaS. Increased user acquisition by 15% through usability improvements and A/B testing, and maintained component libraries and design systems.</p></div></div>
 <h2 style="margin-top:64px">Education</h2>
-<div class="job"><time>2012 – 2016</time><div><h3>B.Sc. Industrial Engineering</h3><p>Islamic Azad University, Najafabad Branch</p></div></div>
+<div class="job"><time>2011 – 2016</time><div><h3>B.A. Industrial Engineering</h3><p>Islamic Azad University, Najafabad (IAUN), Iran</p></div></div>
+<div class="job"><time>Languages</time><div><h3>English and Persian</h3><p>IELTS Academic, Band 6.5 · Persian / Farsi, native</p></div></div>
 </section>
 
 <section id="contact" style="padding-top:0">
 <div class="contact">
 <h2>Let’s work together</h2>
 <p>I’m open to remote roles and projects. Send a short note about what you’re building and I’ll reply.</p>
-<a class="btn p" href="mailto:alinj0022@gmail.com">alinj0022@gmail.com</a>
+<div class="btns"><a class="btn p" href="mailto:alinj0022@gmail.com">alinj0022@gmail.com</a><a class="btn" href="Ali_Parviz_Ghajari_Resume.pdf" download>Download resume</a></div>
 <div class="links">
 <a href="https://dribbble.com/ali47" rel="noopener">Dribbble</a>
 <a href="https://www.linkedin.com/in/ali-parviz-9133161bb/" rel="noopener">LinkedIn</a>
@@ -206,6 +306,16 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 </div>
 </main>
 
-<footer><div class="wrap"><span>© 2026 Ali Ghajari</span><span>Updated Dec 2026</span></div></footer>
+<footer><div class="wrap"><span>© 2026 Ali Parviz Ghajari</span><span>Updated Dec 2026</span></div></footer>
+<script>
+(function(){
+document.querySelectorAll('h2,.facts>div,.job,.about>div,.contact,.impact>div,.case').forEach(function(e){e.classList.add('rv')});
+var els=document.querySelectorAll('.rv,.proj,.skill,.ring');
+function count(n){var t=+n.dataset.n,s=null;function f(ts){s=s||ts;var p=Math.min((ts-s)/1200,1);n.textContent=Math.round(t*(1-Math.pow(1-p,3)))+(n.dataset.s||'%');if(p<1)requestAnimationFrame(f)}requestAnimationFrame(f)}
+if(matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return}
+var io=new IntersectionObserver(function(en){en.forEach(function(x){if(!x.isIntersecting)return;var e=x.target;e.classList.add('in');io.unobserve(e);var n=e.querySelector('[data-n]');if(n)count(n)})},{threshold:.15,rootMargin:'0px 0px -5% 0px'});
+els.forEach(function(e){io.observe(e)});
+})();
+</script>
 </body>
 </html>
